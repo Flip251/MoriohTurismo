@@ -1,0 +1,103 @@
+/* O IMPORT DEVE SER SEMPRE A PRIMEIRA LINHA */
+@import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@700;900&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #fcfcfc;
+    overflow-x: hidden; 
+}
+
+/* Navbar */
+.navbar {
+    background-color: #8a2be2 !important; 
+    border-bottom: 5px solid #ffd700; 
+    box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+}
+
+.navbar-brand {
+    font-family: 'Cinzel', serif; /* Certifique-se da letra maiúscula 'C' */
+    font-size: 2.2rem;
+    color: #ffd700 !important;
+    text-shadow: 3px 3px 0px #4b0082; 
+    letter-spacing: 2px;
+}
+
+.nav-link {
+    font-weight: bold;
+    color: white !important;
+}
+
+.nav-link:hover {
+    color: #ffd700 !important;
+    transform: scale(1.05);
+}
+
+/* Hero Section */
+.hero-section {
+    background: linear-gradient(135deg, #ffd700 0%, #ff8c00 100%);
+    padding: 80px 0;
+    width: 100%;
+    border-bottom: 5px solid #8a2be2;
+}
+
+.hero-section h1 {
+    color: #4b0082;
+    font-weight: 900;
+    text-shadow: 3px 3px 0px white;
+}
+
+.text-purple-dark {
+    color: #2c003e;
+}
+
+/* Carrossel ajustado */
+.carousel-item img {
+    height: 600px; 
+    object-fit: cover;
+    object-position: center; 
+}
+
+/* Botão Morioh */
+.btn-morioh {
+    display: inline-block;
+    background-color: #8a2be2;
+    color: white !important;
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 50px;
+    padding: 12px 35px;
+    border: none;
+    transition: 0.3s;
+}
+
+.btn-morioh:hover {
+    background-color: #ffd700;
+    color: #4b0082 !important;
+    box-shadow: 0 5px 15px rgba(138, 43, 226, 0.4);
+    transform: translateY(-3px);
+}
+
+.text-purple {
+    color: #8a2be2;
+}
+
+/* Bordas do Mapa */
+.border-purple {
+    border-color: #8a2be2 !important;
+    border-width: 5px !important;
+}
+
+/* Mobile */
+@media (max-width: 768px) {
+    .carousel-item img {
+        height: 350px;
+    }
+    .hero-section h1 {
+        font-size: 3rem;
+    }
+}
